@@ -71,7 +71,7 @@ const translations = {
     footer_email: "info@tourly.al",
     footer_phone: "+355 684 170 700",
     
-    footer_copyright: "© 2024 Tourly. All rights reserved.",
+    footer_copyright: "© 2027 Tourly. All rights reserved.",
     footer_privacy: "Privacy Policy",
     footer_terms: "Terms of Service",
     
@@ -324,7 +324,7 @@ const translations = {
     footer_email: "info@tourly.al",
     footer_phone: "+355 684 170 700",
     
-    footer_copyright: "© 2024 Tourly. Të gjitha të drejtat e rezervuara.",
+    footer_copyright: "© 2027 Tourly. Të gjitha të drejtat e rezervuara.",
     footer_privacy: "Politika e Privatësisë",
     footer_terms: "Kushtet e Shërbimit",
     
@@ -440,7 +440,7 @@ const translations = {
     footer_email: "info@tourly.al",
     footer_phone: "+355 684 170 700",
     
-    footer_copyright: "© 2024 Tourly. Alle Rechte vorbehalten.",
+    footer_copyright: "© 2027 Tourly. Alle Rechte vorbehalten.",
     footer_privacy: "Datenschutzrichtlinie",
     footer_terms: "Nutzungsbedingungen",
     
@@ -618,7 +618,7 @@ const translations = {
     footer_email: "info@tourly.al",
     footer_phone: "+355 684 170 700",
     
-    footer_copyright: "© 2024 Tourly. Tous droits réservés.",
+    footer_copyright: "© 2027 Tourly. Tous droits réservés.",
     footer_privacy: "Politique de Confidentialité",
     footer_terms: "Conditions de Service",
     
@@ -734,7 +734,7 @@ const translations = {
     footer_email: "info@tourly.al",
     footer_phone: "+355 684 170 700",
     
-    footer_copyright: "© 2024 Tourly. Tutti i diritti riservati.",
+    footer_copyright: "© 2027 Tourly. Tutti i diritti riservati.",
     footer_privacy: "Politica Privacy",
     footer_terms: "Termini di Servizio",
     
